@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hug Express</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+    <!-- encabesado principal del sitio -->
+    <header class="headerNavegacion">
+        <div class="cajaLogo">
+            <img src="static/images/logo.png" alt="Hug Express Logo" class="imagenLogo">
+            <span class="tituloMarca">Hug Express</span>
+        </div>
+        <div class="contenedorBusqueda">
+            <input type="text" placeholder="Buscar amigos..." class="inputBuscador">
+            <button class="botonBuscar">Buscar</button>
+        </div>
+        <div class="enlacesHeader">
+            <a href="#" id="how-it-works">¿Cómo funciona?</a>
+        </div>
+    </header>
+
+    <!-- barra de navegacion tipo breadcrumb -->
+    <nav class="rutaNavegacion">
+        <img src="static/images/home.png" alt="Inicio" class="imagenHome">
+        <span class="separator">&gt;</span>
+        <span class="elementoRuta">Red de Amigos</span>
+        <span class="separator">&gt;</span>
+        <span class="elementoRuta active">Enviar Abrazos</span>
+    </nav>
+
+    <!-- contenedor del contenido principal -->
+    <main class="contenidoPrincipal">
+        
+        <section class="listaAmigos">
+            
+            <!-- tarjeta del usuario horacio -->
+            <article class="tarjetaAmigo">
+                <div class="cajaAvatar">
+                    <img src="static/images/horacio.png" alt="Horacio Oliveira" class="imagenPerfil">
+                </div>
+                <div class="detallesUsuario">
+                    <h2 class="nombreAmigo">Horacio Oliveira</h2>
+                    <p class="fraseCita">"Un abrazo siempre nos conecta con quienes más apreciamos, sin importar la distancia."</p>
+                    <p class="fechaAmigos">Conectados desde: 24/Julio/2024</p>
+                </div>
+                <div class="cajaAcciones">
+                    <span class="textoContador"><strong id="count-1">3</strong> abrazo(s)</span>
+                    <button class="botonEnviarAbrazo" onclick="incrementHugs('count-1')">Enviar Abrazo</button>
+                </div>
+            </article>
+
+            <!-- tarjeta de aureliano -->
+            <article class="tarjetaAmigo">
+                <div class="cajaAvatar">
+                    <img src="static/images/aureliano.png" alt="Aureliano Buendía" class="imagenPerfil">
+                </div>
+                <div class="detallesUsuario">
+                    <h2 class="nombreAmigo">Aureliano Buendía</h2>
+                    <p class="fraseCita">"Saludos desde Macondo a toda la comunidad de Hug Express."</p>
+                    <p class="fechaAmigos">Conectados desde: 18/Agosto/2024</p>
+                </div>
+                <div class="cajaAcciones">
+                    <span class="textoContador"><strong id="count-2">2</strong> abrazo(s)</span>
+                    <button class="botonEnviarAbrazo" onclick="incrementHugs('count-2')">Enviar Abrazo</button>
+                </div>
+            </article>
+
+            <!-- tarjeta de ricardo -->
+            <article class="tarjetaAmigo">
+                <div class="cajaAvatar">
+                    <img src="static/images/ricardo.png" alt="Ricardo Somocurcio" class="imagenPerfil">
+                </div>
+                <div class="detallesUsuario">
+                    <h2 class="nombreAmigo">Ricardo Somocurcio</h2>
+                    <p class="fraseCita">"Traduciendo emociones en abrazos virtuales día a día."</p>
+                    <p class="fechaAmigos">Conectados desde: 10/Agosto/2024</p>
+                </div>
+                <div class="cajaAcciones">
+                    <span class="textoContador"><strong id="count-3">6</strong> abrazo(s)</span>
+                    <button class="botonEnviarAbrazo" onclick="incrementHugs('count-3')">Enviar Abrazo</button>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- panel de informacion lateral -->
+        <aside class="sidebarInformacion">
+            <p class="textoBannerUno">
+                Tu plataforma favorita para compartir cálidos <strong>abrazos virtuales</strong> con tus seres queridos.
+            </p>
+            <p class="textoBannerDos">
+                <u>¡Acorta cualquier distancia enviando un abrazo hoy mismo!</u>
+            </p>
+        </aside>
+    </main>
+
+    <!-- aviso de cookies en la parte inferior -->
+    <div id="cookie-banner" class="avisoCookies">
+        <div class="contenedorCookies">
+            <div class="cajaIconoCookie">
+                <img src="static/images/cookies.png" alt="Cookies" class="imagenCookie">
+            </div>
+            <p class="mensajeCookies">
+                Hug Express utiliza cookies para mejorar tu experiencia y personalizar la navegación. Al aceptar, estás de acuerdo con nuestra <a href="#">política de privacidad y cookies</a>.
+            </p>
+            <button id="accept-cookies-btn" class="botonAceptar">Aceptar</button>
+        </div>
+    </div>
+
+    <script src="static/js/script.js"></script>
+</body>
+</html>
